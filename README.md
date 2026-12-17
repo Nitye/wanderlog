@@ -6,6 +6,8 @@ reflects **how long you spent** on it. No login, all data stays in your browser.
 
 Built with Vite + React, deployed to GitHub Pages.
 
+*Built with Claude as an AI pair-programmer.*
+
 ## How it works
 
 - A real, draggable globe (D3 orthographic projection — country outlines only,
